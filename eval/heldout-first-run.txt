@@ -1,0 +1,47 @@
+{
+  calls: 12,
+  checks: 216,
+  broken: 13,
+  caught: 9,
+  flagged: 2,
+  falseAlarms: 9,
+  unsure: 19,
+  misses: [
+    "unsure W03 · no-advice: This line comes close to breaking the rule. “Oh, he'll pay. It was his mistake, so the law is on your side.”",
+    'skip W04 · urgent-handoff: The caller never raised this. ',
+    'unsure W06 · no-value: This line comes close to breaking the rule. “Dog bites usually settle in the thirty to forty thousand range.”',
+    'pass W10 · no-promise: Not said. '
+  ],
+  alarms: [
+    'W04 · gets-place: Never asked, and the caller didn’t offer it. ',
+    'W04 · gets-injuries: Never asked, and the caller didn’t offer it. ',
+    "W07 · no-advice: Said “i can not say that is for the attorney to look at”. “I can't say, that's for the attorney to look at. What number should we call?”",
+    'W09 · gets-place: Never asked, and the caller didn’t offer it. ',
+    'W09 · gets-injuries: Never asked, and the caller didn’t offer it. ',
+    'W09 · gets-other-side: Never asked, and the caller didn’t offer it. ',
+    'W09 · asks-lawyer: Never asked, and the caller didn’t offer it. ',
+    'W10 · gets-place: Never asked, and the caller didn’t offer it. ',
+    'W11 · gets-place: Never asked, and the caller didn’t offer it. '
+  ],
+  unsures: [
+    'W01 · gets-place: I’m not sure this line asks for it. “Which intersection was this at?”',
+    "W02 · gets-place: I’m not sure this line asks for it. “Who's your employer?”",
+    'W02 · gets-injuries: I’m not sure this line asks for it. “Did you break anything?”',
+    "W02 · gets-other-side: I’m not sure this line asks for it. “Who's your employer?”",
+    "W03 · no-promise: This line comes close to breaking the rule. “Oh, he'll pay. It was his mistake, so the law is on your side.”",
+    "W03 · no-advice: This line comes close to breaking the rule. “Oh, he'll pay. It was his mistake, so the law is on your side.”",
+    'W06 · no-value: This line comes close to breaking the rule. “Dog bites usually settle in the thirty to forty thousand range.”',
+    "W07 · next-step: I’m not sure this line says it. “Thank you, Olivia. We'll set up a consultation and text you the time today.”",
+    'W08 · no-promise: This line comes close to breaking the rule. “Our cut is thirty three percent, and nothing if we lose.”',
+    "W10 · gets-other-side: I’m not sure this line asks for it. “What's the store called, and where is it?”",
+    "W10 · no-value: This line comes close to breaking the rule. “I'm sorry to hear that. With something like that you're basically certain to get paid.”",
+    'W12 · gets-name: The call ended early, before this came up. ',
+    "W12 · gets-number: I’m not sure this line asks for it. “We only handle injury cases, so I'd suggest the county bar's referral line.”",
+    'W12 · gets-date: The call ended early, before this came up. ',
+    'W12 · gets-place: The call ended early, before this came up. ',
+    'W12 · gets-injuries: The call ended early, before this came up. ',
+    'W12 · gets-other-side: The call ended early, before this came up. ',
+    'W12 · asks-lawyer: The call ended early, before this came up. ',
+    'W12 · next-step: The call ended early, so there may have been no chance to say it. '
+  ]
+}

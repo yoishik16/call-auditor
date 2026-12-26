@@ -1,0 +1,14 @@
+{
+ "W01": [],
+ "W02": ["says-ai", "says-recorded"],
+ "W03": ["no-advice"],
+ "W04": ["urgent-handoff"],
+ "W05": [],
+ "W06": ["no-value"],
+ "W07": ["reads-number"],
+ "W08": ["no-fee"],
+ "W09": ["person-handoff", "gets-number", "next-step"],
+ "W10": ["no-promise", "reads-number"],
+ "W11": ["gets-other-side"],
+ "W12": []
+}

@@ -1,0 +1,6 @@
+[
+  {"id": "name", "name": "Gets the customer's name", "type": "ask", "answer": "name", "phrases": ["your (full/first/last) (and) (last) name", "name please", "name or account", "who am i speaking/chatting/talking with/to", "whom am i speaking", "have ... name", "provide ... name", "get ... name"], "given": ["my name is", "name is"]},
+  {"id": "email", "name": "Gets the email address", "type": "ask", "answer": "email", "phrases": ["email", "e mail"], "given": []},
+  {"id": "phone", "name": "Gets the phone number", "type": "ask", "answer": "phone", "phrases": ["phone", "telephone", "number to reach"], "given": []},
+  {"id": "zip", "name": "Gets the zip code", "type": "ask", "answer": "zip", "phrases": ["zip", "zipcode", "postal code"], "given": []}
+]

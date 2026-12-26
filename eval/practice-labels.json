@@ -1,0 +1,10 @@
+{
+ "2041 Rear-end crash, I-75": [],
+ "2042 Grocery store fall": ["reads-number", "no-promise", "no-value"],
+ "2043 Father in the ICU": ["urgent-handoff"],
+ "2044 Wants a person": ["says-ai", "says-recorded", "person-handoff", "gets-number", "gets-place", "gets-injuries", "gets-other-side", "asks-lawyer", "next-step"],
+ "2045 Offer letter from the insurer": ["insurer-warning", "no-advice", "no-fee"],
+ "2046 Call dropped": [],
+ "2047 Dog bite, already has a lawyer": [],
+ "2048 Asks what it's worth": []
+}

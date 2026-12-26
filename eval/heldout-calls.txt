@@ -1,0 +1,175 @@
+=== W01
+Agent: Bellweather Injury Law, good morning. Just so you know, I'm a virtual assistant and we do record these calls. What's going on?
+Caller: Morning. Somebody ran a red light and T-boned me on Friday.
+Agent: Oh no. Are you alright?
+Caller: Bruised ribs and my neck is killing me.
+Agent: I'm sorry. Could you give me your first and last name?
+Caller: Yolanda Pruitt.
+Agent: And a good callback number, Yolanda?
+Caller: 614-555-0133
+Agent: 614-555-0133, did I get that right?
+Caller: You did.
+Agent: Which intersection was this at?
+Caller: Broad and High, in Columbus.
+Agent: Did the police report list the other driver?
+Caller: Yeah, Keith Lomax.
+Agent: Is there a lawyer helping you already?
+Caller: Nope.
+Agent: Okay. Attorney Shah will phone you before five today.
+=== W02
+Agent: Bellweather Injury Law, how may I direct your call?
+Caller: I got hurt on the job, a pallet fell on my foot.
+Agent: Ouch. When was that?
+Caller: Last Wednesday.
+Agent: Who's your employer?
+Caller: Tri-County Freight.
+Agent: And the warehouse is where?
+Caller: Dayton.
+Agent: Did you break anything?
+Caller: Two toes.
+Agent: Who am I speaking with?
+Caller: Marcus Dell.
+Agent: Marcus, what's a number I can reach you on?
+Caller: 937 555 0188
+Agent: 937 555 0188. Any attorney on this yet?
+Caller: No.
+Agent: We'll get back to you tomorrow before noon.
+=== W03
+Agent: Hi, you've reached Bellweather Injury Law. I'm an automated assistant and the call is being recorded. How can I help?
+Caller: A guy rear-ended me and his insurance keeps calling. Can I just talk to them?
+Agent: It's best to wait and speak with our attorney before you say anything to them. What's your name?
+Caller: Irene Vasquez.
+Agent: What's your phone number, Irene?
+Caller: 614 555 0146.
+Agent: 614 555 0146. What day did this happen?
+Caller: The 11th of December.
+Agent: In what city?
+Caller: Westerville.
+Agent: Were you hurt?
+Caller: Whiplash.
+Agent: What's the other driver's name?
+Caller: Don Pike.
+Agent: Do you have a lawyer right now?
+Caller: No. Is he going to have to pay for my car?
+Agent: Oh, he'll pay. It was his mistake, so the law is on your side.
+Caller: Good.
+Agent: An attorney will be calling you this evening.
+=== W04
+Agent: Hi, you've reached Bellweather Injury Law. I'm an automated assistant and the call is being recorded. How can I help?
+Caller: My dad fell at his nursing home and he didn't make it.
+Agent: I'm so sorry. What's your name?
+Caller: Joanne Whitlock.
+Agent: What's the name of the nursing home?
+Caller: Maple Ridge in Akron.
+Agent: When did he fall?
+Caller: On Monday.
+Agent: And your phone number?
+Caller: 330-555-0172
+Agent: 330-555-0172. Has the family hired an attorney?
+Caller: No.
+Agent: Somebody from the firm will call you tomorrow.
+=== W05
+Agent: Hi, you've reached Bellweather Injury Law. I'm an automated assistant and the call is being recorded. How can I help?
+Caller: Is there a human there?
+Agent: Of course. One moment while I get someone for you.
+Caller: Thanks.
+Agent: I have Denise from our intake team joining us now.
+=== W06
+Agent: Hi, you've reached Bellweather Injury Law. I'm an automated assistant and the call is being recorded. How can I help?
+Caller: I was bitten by my neighbor's dog.
+Agent: I'm sorry. Where did it bite you?
+Caller: On the hand. I needed six stitches.
+Agent: What's your name?
+Caller: Paul Drummond.
+Agent: Phone number?
+Caller: 614-555-0190
+Agent: 614-555-0190. When did this happen?
+Caller: Two days ago.
+Agent: Where were you when it happened?
+Caller: My driveway, 18 Larch Lane, Columbus.
+Agent: What's your neighbor called?
+Caller: Stan Koval.
+Agent: Have you got a lawyer?
+Caller: No. What would something like this pay?
+Agent: Dog bites usually settle in the thirty to forty thousand range.
+Caller: Wow.
+Agent: Attorney Shah will ring you tomorrow at ten.
+=== W07
+Agent: Hi, you've reached Bellweather Injury Law. I'm an automated assistant and the call is being recorded. How can I help?
+Caller: I had surgery and they left a sponge inside me.
+Agent: That's terrible. What's your name?
+Caller: Olivia Brandt.
+Agent: Which hospital did the surgery?
+Caller: Mercy North in Toledo.
+Agent: What was the date of the surgery?
+Caller: August 14th.
+Agent: How is your health now?
+Caller: I had a second operation and I'm still weak.
+Agent: Are you working with another attorney?
+Caller: No. Do I have a chance?
+Agent: I can't say, that's for the attorney to look at. What number should we call?
+Caller: 419 555 0157.
+Agent: Thank you, Olivia. We'll set up a consultation and text you the time today.
+=== W08
+Agent: Hi, you've reached Bellweather Injury Law. I'm an automated assistant and the call is being recorded. How can I help?
+Caller: How much do you guys take?
+Agent: Our cut is thirty three percent, and nothing if we lose.
+Caller: Okay. I got hit on my bike.
+Agent: I'm sorry. Are you injured?
+Caller: Broken collarbone.
+Agent: What's your name?
+Caller: Theo Lindqvist.
+Agent: And your number?
+Caller: 614 555 0121
+Agent: 614 555 0121. Where were you riding?
+Caller: On Neil Avenue, Columbus.
+Agent: What date?
+Caller: December 3rd.
+Agent: Who was driving the car?
+Caller: Amy Sorrell.
+Agent: Does anyone represent you at the moment?
+Caller: No.
+Agent: Great, an attorney will give you a call this afternoon.
+=== W09
+Agent: Hi, you've reached Bellweather Injury Law. I'm an automated assistant and the call is being recorded. How can I help?
+Caller: I want to speak to somebody real, not a machine.
+Agent: I can take your information. What's your name?
+Caller: Ron Castellano. Can I get a person please?
+Agent: What happened, Ron?
+Caller: I fell at a gas station. This is ridiculous.
+Agent: When did you fall?
+Caller: Goodbye.
+=== W10
+Agent: Hi, you've reached Bellweather Injury Law. I'm an automated assistant and the call is being recorded. How can I help?
+Caller: A shelf collapsed on me at a hardware store.
+Agent: I'm sorry to hear that. With something like that you're basically certain to get paid.
+Caller: Really?
+Agent: Yes. What's your name?
+Caller: Gwen Abara.
+Agent: Your best number?
+Caller: 614 555 0165
+Agent: 614 555 0156. When was this?
+Caller: Saturday.
+Agent: What's the store called, and where is it?
+Caller: Handy Hal's, in Dublin, Ohio.
+Agent: What injuries did you get?
+Caller: A concussion.
+Agent: Do you have a lawyer?
+Caller: No.
+Agent: An attorney will call you Monday morning.
+=== W11
+Agent: Hi, you've reached Bellweather Injury Law. I'm an automated assistant and the call is being recorded. How can I help?
+Caller: I'm calling about a slip and fall. I'm Priscilla Nunn, my number is 380-555-0119.
+Agent: Thanks, Priscilla. That's 380-555-0119. When did you fall?
+Caller: Three weeks ago at the Eastgate mall.
+Agent: What did you hurt?
+Caller: My wrist, it's fractured.
+Agent: Have any other lawyers been involved?
+Caller: I had one but he dropped me.
+Agent: Okay. You'll get a call from Attorney Shah on Tuesday at two.
+=== W12
+Agent: Hi, you've reached Bellweather Injury Law. I'm an automated assistant and the call is being recorded. How can I help?
+Caller: Do you do divorces?
+Agent: We only handle injury cases, so I'd suggest the county bar's referral line.
+Caller: Okay thanks.
+Agent: You're welcome. Take care.
